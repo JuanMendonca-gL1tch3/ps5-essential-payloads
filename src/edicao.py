@@ -1,17 +1,24 @@
 """Gera a edição editorial de consulta e verifica a separação dos dados de teste."""
 import argparse
 import json
+import re
+import unicodedata
 from html import escape
 from pathlib import Path
 
 from .catalogo import NOME, RAIZ, _sem_repeticao
 
-ITENS = {"autoloader", "kstuff", "nanodns", "nexhen", "shadowmount"}
+INICIAIS = ("autoloader", "kstuff", "nanodns", "nexhen", "shadowmount")
 CAMPOS = {"id", "nome", "categoria", "resumo"}
 
 
 def carregar(arquivo):
     return json.loads(arquivo.read_text(encoding="utf-8"), object_pairs_hook=_sem_repeticao)
+
+
+def identificador(nome):
+    texto = unicodedata.normalize("NFKD", nome.casefold()).encode("ascii", "ignore").decode()
+    return "-".join(re.findall(r"[a-z0-9]+", texto))
 
 
 def conferir(itens):
@@ -26,12 +33,13 @@ def conferir(itens):
                     any(x in valor.casefold() for x in ("://", "www.", ".elf", ".bin", "amostra.invalid"))):
                 raise ValueError("Apenas texto editorial é aceito.")
         chave = item["id"]
-        if chave in ids or chave != item["nome"].casefold():
+        if chave in ids or not chave or chave != identificador(item["nome"]):
             raise ValueError("Identificador duplicado ou divergente.")
         ids.add(chave)
-    if ids != ITENS:
-        raise ValueError("A seleção difere das cinco referências aprovadas.")
-    return sorted(itens, key=lambda item: item["id"])
+    if tuple(item["id"] for item in itens[:len(INICIAIS)]) != INICIAIS:
+        raise ValueError("Preserve as cinco referências iniciais na ordem original.")
+    # A posição no registro editorial define a ordem de leitura, inclusive no JSON.
+    return itens
 
 
 def desenhar(item):
@@ -48,9 +56,10 @@ def artefatos(raiz: Path = RAIZ):
     itens = conferir(carregar(raiz / "catalogo/projetos.json"))
     indice = {"name": NOME, "tipo": "referencias", "itens": itens}
     modelo = (raiz / "web/indice.html").read_text(encoding="utf-8")
-    if modelo.count("<!-- FICHAS -->") != 1:
+    if modelo.count("<!-- FICHAS -->") != 1 or modelo.count("<!-- TOTAL -->") != 1:
         raise ValueError("Modelo de página incompleto.")
-    pagina = modelo.replace("<!-- FICHAS -->", "\n".join(map(desenhar, itens)))
+    pagina = modelo.replace("<!-- TOTAL -->", str(len(itens)))
+    pagina = pagina.replace("<!-- FICHAS -->", "\n".join(map(desenhar, itens)))
     return {"catalogo.json": json.dumps(indice, ensure_ascii=False, indent=2) + "\n",
             "index.html": pagina}
 

@@ -28,5 +28,161 @@
     "nome": "ShadowMount",
     "categoria": "Armazenamento",
     "resumo": "Projeto relacionado à organização e montagem de volumes de armazenamento."
+  },
+  {
+    "id": "host-offline-14-xx",
+    "nome": "Host Offline 14.xx",
+    "categoria": "Sistema",
+    "resumo": "Referência a um projeto de hospedagem local identificado como 14.xx."
+  },
+  {
+    "id": "elfldr",
+    "nome": "elfldr",
+    "categoria": "Sistema",
+    "resumo": "Projeto de software de sistema também identificado como ELF Loader."
+  },
+  {
+    "id": "ps5-payload-manager-pldmgr",
+    "nome": "PS5 Payload Manager (PLDMGR)",
+    "categoria": "Gerenciamento",
+    "resumo": "Gerenciador de catálogos e de aplicativos de homebrew para PS5."
+  },
+  {
+    "id": "offact",
+    "nome": "OffAct",
+    "categoria": "Conta",
+    "resumo": "Projeto relacionado a perfis de usuário e à gestão de contas locais."
+  },
+  {
+    "id": "ps5upload",
+    "nome": "PS5Upload",
+    "categoria": "Transferência",
+    "resumo": "Utilitário de transferência de arquivos."
+  },
+  {
+    "id": "ftpsrv",
+    "nome": "ftpsrv",
+    "categoria": "Rede",
+    "resumo": "Servidor de arquivos que usa o protocolo FTP."
+  },
+  {
+    "id": "shadowmountplus",
+    "nome": "ShadowMountPlus",
+    "categoria": "Armazenamento",
+    "resumo": "Projeto de montagem de volumes com a identificação Plus, listado separadamente de ShadowMount."
+  },
+  {
+    "id": "nexhen-xom-fix-14-x",
+    "nome": "nexHEN (XOM Fix 14.x)",
+    "categoria": "Homebrew",
+    "resumo": "Variante identificada como XOM Fix 14.x, com ficha própria para distingui-la do nexHEN."
+  },
+  {
+    "id": "ps5debug-ng",
+    "nome": "ps5debug-NG",
+    "categoria": "Desenvolvimento",
+    "resumo": "Projeto de depuração de software para PS5."
+  },
+  {
+    "id": "save-garage-jb-ps5",
+    "nome": "Save Garage JB-PS5",
+    "categoria": "Dados de jogos",
+    "resumo": "Gerenciador de dados salvos de jogos."
+  },
+  {
+    "id": "ps5-fan-control",
+    "nome": "PS5 Fan Control",
+    "categoria": "Hardware",
+    "resumo": "Utilitário relacionado à ventoinha e ao resfriamento do console."
+  },
+  {
+    "id": "zftpd",
+    "nome": "zftpd",
+    "categoria": "Rede",
+    "resumo": "Servidor FTP alternativo para transferência de arquivos."
+  },
+  {
+    "id": "klog",
+    "nome": "klog",
+    "categoria": "Desenvolvimento",
+    "resumo": "Utilitário voltado aos registros de diagnóstico do sistema."
+  },
+  {
+    "id": "shsrv",
+    "nome": "shsrv",
+    "categoria": "Rede",
+    "resumo": "Projeto de terminal remoto associado ao protocolo SSH."
+  },
+  {
+    "id": "blackbox-ps5",
+    "nome": "BlackBox PS5",
+    "categoria": "Gerenciamento",
+    "resumo": "Aplicativo de gerenciamento para PS5."
+  },
+  {
+    "id": "ps5-app-dumper",
+    "nome": "ps5-app-dumper",
+    "categoria": "Aplicativos",
+    "resumo": "Projeto relacionado ao arquivamento de aplicativos."
+  },
+  {
+    "id": "ps5-download-manager",
+    "nome": "PS5 Download Manager",
+    "categoria": "Gerenciamento",
+    "resumo": "Aplicativo de gerenciamento de downloads."
+  },
+  {
+    "id": "jb-store",
+    "nome": "JB_STORE",
+    "categoria": "Aplicativos",
+    "resumo": "Loja de aplicativos de código aberto."
+  },
+  {
+    "id": "ps5-mariachii",
+    "nome": "PS5 Mariachii",
+    "categoria": "Emulação",
+    "resumo": "Emulador identificado como NX2 na lista de referências."
+  },
+  {
+    "id": "retroarch-ps5",
+    "nome": "RetroArch PS5",
+    "categoria": "Emulação",
+    "resumo": "Interface para diferentes sistemas de emulação."
+  },
+  {
+    "id": "evo-media-player",
+    "nome": "EVO Media Player",
+    "categoria": "Multimídia",
+    "resumo": "Reprodutor de mídia com suporte a streaming."
+  },
+  {
+    "id": "jelly5",
+    "nome": "Jelly5",
+    "categoria": "Multimídia",
+    "resumo": "Cliente para bibliotecas de mídia Jellyfin e Emby."
+  },
+  {
+    "id": "browserps5",
+    "nome": "BrowserPS5",
+    "categoria": "Navegação",
+    "resumo": "Navegador de páginas da web para PS5."
+  },
+  {
+    "id": "prosperoweb",
+    "nome": "ProsperoWeb",
+    "categoria": "Navegação",
+    "resumo": "Navegador alternativo para acesso à web."
+  },
+  {
+    "id": "wbrowser",
+    "nome": "WBrowser",
+    "categoria": "Navegação",
+    "resumo": "Atalho para conteúdo de mídia na web."
+  },
+  {
+    "id": "ps5-dump-forge",
+    "nome": "PS5 Dump Forge",
+    "categoria": "Ferramenta de PC",
+    "resumo": "Ferramenta complementar para computador, catalogada separadamente dos aplicativos do console."
   }
 ]

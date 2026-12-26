@@ -1,12 +1,14 @@
 # PS5 Essential Payloads
 
-[Consultar as cinco fichas](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/) · [Índice JSON](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/catalogo.json) · [Sugerir um projeto](https://github.com/JuanMendonca-gL1tch3/ps5-essential-payloads/issues/new?template=sugestao.yml)
+[Consultar o catálogo](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/) · [Índice JSON](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/catalogo.json) · [Sugerir um projeto](https://github.com/JuanMendonca-gL1tch3/ps5-essential-payloads/issues/new?template=sugestao.yml)
 
 Catálogo independente de referências de homebrew para PS5. A página permite pesquisar por nome e descrição, filtrar por categoria e consultar os mesmos dados em JSON.
 
 **Escopo desta edição.** As fichas são informativas. Não incluem arquivos, links de execução, instruções de desbloqueio ou uma fonte de downloads para o PS5 Payload Manager. A presença de um nome não certifica compatibilidade, autoria ou segurança.
 
-## Referências
+## Referências iniciais
+
+O catálogo reúne 31 fichas. As cinco referências originais permanecem no início. As 26 seguintes seguem a ordem da seleção complementar, sem repetir nanoDNS e nexHEN. A ordem serve para consulta.
 
 | Nome | Categoria |
 | --- | --- |
@@ -16,7 +18,7 @@ Catálogo independente de referências de homebrew para PS5. A página permite p
 | nexHEN | Homebrew |
 | ShadowMount | Armazenamento |
 
-Os nomes refletem a seleção inicial. Autoloader é um termo genérico. As categorias são editoriais e podem ser revistas pela comunidade.
+Autoloader é um termo genérico. ShadowMountPlus e a variante nexHEN (XOM Fix 14.x) têm fichas próprias. As categorias são editoriais e podem ser revistas pela comunidade.
 
 ## Como participar
 
@@ -24,7 +26,7 @@ Procure propostas em [Issues](https://github.com/JuanMendonca-gL1tch3/ps5-essent
 
 ## Ferramentas complementares
 
-Nenhuma ferramenta de computador aprovada até o momento. As sugestões para essa seção são analisadas separadamente.
+**PS5 Dump Forge** consta no índice como ferramenta de computador. No site, use o filtro **Ferramenta de PC** para consultá-la.
 
 ## Dados e manutenção
 
