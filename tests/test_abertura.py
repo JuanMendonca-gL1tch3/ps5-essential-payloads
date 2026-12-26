@@ -22,11 +22,11 @@ class Abertura(unittest.TestCase):
         self.assertGreaterEqual(len(dados["itens"]), 31)
         self.assertEqual(dados["itens"][30]["nome"], "PS5 Dump Forge")
         self.assertEqual(dados["tipo"], "referencias")
-        self.assertEqual(carregar(RAIZ / "public/payloads.json")["payloads"], [])
+        self.assertEqual(carregar(RAIZ / "docs/payloads.json"), carregar(RAIZ / "public/payloads.json"))
 
     def test_html_e_json_coincidem(self):
         arquivos = artefatos()
-        self.assertEqual(set(arquivos), {"index.html", "catalogo.json"})
+        self.assertEqual(set(arquivos), {"index.html", "catalogo.json", "payloads.json"})
         html = arquivos["index.html"]
         itens = json.loads(arquivos["catalogo.json"])["itens"]
         self.assertEqual(re.findall(r'<article id="([^"]+)"', html), [x["id"] for x in itens])

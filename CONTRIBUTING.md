@@ -8,7 +8,7 @@ Ao abrir uma sugestão, informe a página oficial, a finalidade e a documentaç�
 
 O responsável pelo catálogo avalia a origem, a utilidade, a manutenção, a documentação e os pedidos da comunidade. A demanda ajuda a priorizar a revisão. A equipe registra a decisão e o motivo na discussão do pedido.
 
-Ferramentas de computador têm seção própria no README. Os exemplos usados nos testes permanecem separados do catálogo público. Esta edição não distribui arquivos de terceiros.
+Ferramentas de computador têm seção própria no README. Os exemplos usados nos testes permanecem separados do catálogo público. A fonte do Manager aponta para os arquivos publicados pelos autores. O repositório não armazena os instaladores.
 
 ## Problemas com a página
 

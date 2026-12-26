@@ -7,6 +7,7 @@ from html import escape
 from pathlib import Path
 
 from .catalogo import NOME, RAIZ, _sem_repeticao
+from .fonte import validar_fonte
 
 INICIAIS = ("autoloader", "kstuff", "nanodns", "nexhen", "shadowmount")
 CAMPOS = {"id", "nome", "categoria", "resumo"}
@@ -54,13 +55,15 @@ def desenhar(item):
 
 def artefatos(raiz: Path = RAIZ):
     itens = conferir(carregar(raiz / "catalogo/projetos.json"))
+    fonte = validar_fonte(carregar(raiz / "public/payloads.json"), itens)
     indice = {"name": NOME, "tipo": "referencias", "itens": itens}
     modelo = (raiz / "web/indice.html").read_text(encoding="utf-8")
     if modelo.count("<!-- FICHAS -->") != 1 or modelo.count("<!-- TOTAL -->") != 1:
         raise ValueError("Modelo de página incompleto.")
     pagina = modelo.replace("<!-- TOTAL -->", str(len(itens)))
     pagina = pagina.replace("<!-- FICHAS -->", "\n".join(map(desenhar, itens)))
-    return {"catalogo.json": json.dumps(indice, ensure_ascii=False, indent=2) + "\n",
+    return {"payloads.json": json.dumps(fonte, ensure_ascii=False, indent=2) + "\n",
+            "catalogo.json": json.dumps(indice, ensure_ascii=False, indent=2) + "\n",
             "index.html": pagina}
 
 
@@ -70,8 +73,6 @@ def validar_edicao(raiz: Path = RAIZ):
     for caminho in pasta.iterdir():
         if caminho.is_symlink() or not caminho.is_file() or caminho.name not in {*esperado, ".nojekyll"}:
             raise ValueError(f"Arquivo fora da edição aprovada: {caminho.name}")
-    if carregar(raiz / "public/payloads.json") != {"name": NOME, "payloads": []}:
-        raise ValueError("O índice técnico não deve conter downloads.")
     for nome, texto in esperado.items():
         if (pasta / nome).read_text(encoding="utf-8") != texto:
             raise ValueError(f"{nome} diverge do registro editorial.")
@@ -88,4 +89,5 @@ if __name__ == "__main__":
         for nome, texto in artefatos().items():
             (RAIZ / "docs" / nome).write_text(texto, encoding="utf-8", newline="\n")
     dados = validar_edicao()
-    print(f"{len(dados['itens'])} fichas validadas. Nenhum binário incluído.")
+    total = len(carregar(RAIZ / "docs/payloads.json")["payloads"])
+    print(f"{len(dados['itens'])} referências e {total} aplicativos validados.")

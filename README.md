@@ -1,10 +1,21 @@
 # PS5 Essential Payloads
 
-[Consultar o catálogo](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/) · [Índice JSON](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/catalogo.json) · [Sugerir um projeto](https://github.com/JuanMendonca-gL1tch3/ps5-essential-payloads/issues/new?template=sugestao.yml)
+[Consultar o catálogo](https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/) · [Sugerir um projeto](https://github.com/JuanMendonca-gL1tch3/ps5-essential-payloads/issues/new?template=sugestao.yml)
 
-Catálogo independente de referências de homebrew para PS5. A página permite pesquisar por nome e descrição, filtrar por categoria e consultar os mesmos dados em JSON.
+## Fonte para o PS5 Payload Manager
 
-**Escopo desta edição.** As fichas são informativas. Não incluem arquivos, links de execução, instruções de desbloqueio ou uma fonte de downloads para o PS5 Payload Manager. A presença de um nome não certifica compatibilidade, autoria ou segurança.
+Em **Adicionar nova fonte**, cole o endereço abaixo.
+
+```text
+https://juanmendonca-gl1tch3.github.io/ps5-essential-payloads/payloads.json
+```
+
+| Aplicativo | Versão e publicação do autor | Observações |
+| --- | --- | --- |
+| BrowserPS5 | [v1.0.0-rc17](https://github.com/ramalhoboss/BrowserPS5/releases/tag/v1.0.0-rc17) | Instalador do navegador. O autor relata teste no firmware 13.60. |
+| EVO Media Player | [v0.7.0](https://github.com/sainsaji/EVO-PLAYER-PS5/releases/tag/v0.7.0) | Instalador do reprodutor de mídia. Esta é a versão mais recente que encontramos com instalador `.elf` avulso. Há edições mais novas em outros formatos. |
+
+Os downloads vêm diretamente das publicações dos autores. O SHA-256 permite conferir se o arquivo corresponde ao que foi revisado. Essa comparação não garante segurança nem compatibilidade com o seu firmware.
 
 ## Referências iniciais
 
@@ -30,9 +41,9 @@ Procure propostas em [Issues](https://github.com/JuanMendonca-gL1tch3/ps5-essent
 
 ## Dados e manutenção
 
-O [registro editorial](catalogo/projetos.json) alimenta a página e o [JSON de consulta](docs/catalogo.json). A lista `itens` contém os campos `id`, `nome`, `categoria` e `resumo`. Cada alteração aprovada fica no histórico do Git.
+O [registro editorial](catalogo/projetos.json) alimenta a página e o [JSON de consulta](docs/catalogo.json). A lista `itens` reúne as 31 fichas informativas. Somente a [fonte do Manager](public/payloads.json) usa a lista `payloads` do [formato de repositórios personalizados](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
 
-O GitHub Pages publica a pasta `docs/` da branch `main`. A demonstração e o índice técnico vazio ficam fora do site. Antes de enviar qualquer revisão, gere os arquivos e rode os testes locais.
+O GitHub Pages publica a pasta `docs/` da branch `main`. O gerador valida os dados da fonte com a [seleção aprovada](src/fonte.py) e grava `docs/payloads.json`. Antes de enviar qualquer revisão, gere os arquivos e rode os testes locais.
 
 Para reproduzir a edição localmente, use Python 3.10 ou superior. Os testes usam a biblioteca padrão e uma conexão temporária em `127.0.0.1`.
 

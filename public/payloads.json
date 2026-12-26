@@ -1,4 +1,31 @@
 {
   "name": "PS5 Essential Payloads",
-  "payloads": []
+  "payloads": [
+    {
+      "id": "browserps5",
+      "name": "BrowserPS5",
+      "filename": "BrowserPS5.elf",
+      "url": "https://github.com/ramalhoboss/BrowserPS5/releases/download/v1.0.0-rc17/BrowserPS5.elf",
+      "version": "v1.0.0-rc17",
+      "last_update": "2026-11-18",
+      "description": "Instalador do navegador BrowserPS5 RN. O autor relata teste no firmware 13.60. Consulte os requisitos da versão antes de usar.",
+      "category": "Navegação",
+      "author": "ramalhoboss",
+      "source": "https://github.com/ramalhoboss/BrowserPS5",
+      "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575"
+    },
+    {
+      "id": "evo-media-player",
+      "name": "EVO Media Player",
+      "filename": "EVOPlayer-v0.7.0-InstallTile.elf",
+      "url": "https://github.com/sainsaji/EVO-PLAYER-PS5/releases/download/v0.7.0/EVOPlayer-v0.7.0-InstallTile.elf",
+      "version": "v0.7.0",
+      "last_update": "2026-08-14",
+      "description": "Instalador do reprodutor de mídia. Versão anterior em ELF, com atalho na área de mídia. Compatibilidade de firmware não informada.",
+      "category": "Multimídia",
+      "author": "sainsaji",
+      "source": "https://github.com/sainsaji/EVO-PLAYER-PS5",
+      "checksum": "829ace433cade99379d5ef79ed4aaefa14d6c04689a32a4edb89bccf6241aa65"
+    }
+  ]
 }
