@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Índice comunitário de referências de homebrew para PS5. Filtre por nome ou categoria e consulte o JSON editorial.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PS5 Essential Payloads · Referências</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.55 "Segoe UI",system-ui,sans-serif;color:#19263c;background:#f5f7fb;--blue:#214ecb;--line:#dbe2ef;--gray:#52647e}
+body,h1,h2,p{margin:0}
+.wrap{max-width:990px;width:91%;margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav,.brand,.actions,.head,footer,.bar,.tools,.count{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav,footer,.bar,.count{justify-content:space-between}
+nav{min-height:78px}
+.brand{font-size:19px;letter-spacing:-.55px;font-weight:710;gap:11px}
+.logo{width:39px;height:39px;background:var(--blue);color:white;border-radius:12px;display:grid;place-items:center}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round}
+.logo svg{width:27px;height:27px}
+a{color:var(--blue);font-weight:600;text-underline-offset:3px}
+[hidden]{display:none!important}
+main{padding:48px 0 0}
+.kicker{color:var(--blue);font-size:12px;font-weight:740;letter-spacing:1.6px;text-transform:uppercase}
+h1{font-size:clamp(33px,5vw,47px);line-height:1.14;letter-spacing:-.048em;margin:10px 0 14px}
+.lead{max-width:680px;font-size:16px;color:var(--gray)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--blue);color:white;border-radius:11px;text-decoration:none;padding:11px 17px;font-size:14px}
+.btn:hover{background:#143eaf}
+.btn.alt{background:white;border:1px solid #cdd7ec;color:var(--blue)}
+.btn.alt:hover{border-color:var(--blue)}
+.tools{margin-top:29px;gap:12px}
+input,select,button{font:inherit;color:inherit}
+label{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);border-radius:11px;flex:1;padding:0 16px;color:var(--gray)}
+input{background:transparent;min-width:0;width:100%;height:46px;border:0;outline:none;color:#17253e}
+select{border:1px solid var(--line);border-radius:11px;background:white;height:48px;padding:0 15px}
+button{background:none;border:0;cursor:pointer;color:var(--blue);font-weight:620;padding:0}
+.count{font-size:14px;margin:17px 1px 11px;color:var(--gray)}
+.list{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 17px #24386a06}
+article{display:flex;gap:18px;padding:20px 24px;align-items:center;border-bottom:1px solid #e8ecf5}
+article:last-child{border:0}
+article:hover{background:#fafbff}
+.icon{height:48px;width:48px;border-radius:14px;display:grid;place-items:center;flex:none;background:#e7efff;color:#204cba;font-weight:750;font-size:22px}
+#kstuff .icon{background:#eee9fd;color:#633ab7}
+#nanodns .icon{background:#dbf4f0;color:#116a65}
+#nexhen .icon{background:#fcebdc;color:#a54e17}
+#shadowmount .icon{background:#e6ebf3;color:#485a75}
+h2{font-size:19px;letter-spacing:-.4px;line-height:1.3}
+.tag{color:#52637d;background:#f2f5fa;border-radius:7px;font-size:12px;font-weight:620;padding:3px 9px}
+.entry p{color:var(--gray);font-size:15px;margin-top:4px}
+#vazio{padding:36px 18px;text-align:center;color:var(--gray)}
+footer{padding:22px 0 32px;font-size:13px;color:var(--gray)}
+a:focus-visible,select:focus-visible,label:focus-within,button:focus-visible{outline:3px solid #5580ff;outline-offset:3px}
+@media(max-width:760px){main{padding-top:30px}.brand{font-size:17px}.actions{margin:2px 0 4px}article{align-items:flex-start;padding:16px;gap:13px}.icon{height:39px;width:39px;border-radius:11px;font-size:19px}.head{gap:8px}nav{padding:14px 0}.tools{margin-top:21px}.entry p{font-size:14px}h2{font-size:18px}}
+@media(max-width:550px){select,label{width:100%;flex-basis:100%}.logo{width:33px;height:33px}.btn{padding:10px 13px}.list{border-radius:14px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Projeto">
+<div class="brand"><span class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="m3 9 11-6 11 6-11 6Z" fill="#ffffff30"/><path d="m3 14 11 6 11-6M3 19l11 6 11-6"/></svg></span>PS5 Essential Payloads</div>
+<a data-gh="" hidden>Repositório ↗</a>
+</nav></header>
+<main class="wrap">
+<p class="kicker">Homebrew · PS5</p>
+<div class="bar">
+<h1>Catálogo de referências</h1>
+<div class="actions">
+<a class="btn" href="./catalogo.json"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/></svg>Ver JSON</a>
+<a class="btn alt" data-gh="/issues/new?template=sugestao.yml" hidden>Sugerir projeto ↗</a>
+</div></div>
+<p class="lead">Explore os projetos por nome ou categoria. Esta edição é informativa e não oferece downloads para o PS5 Payload Manager.</p>
+<div class="tools">
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg><input id="busca" type="search" aria-label="Buscar no catálogo" placeholder="Buscar por nome ou descrição" autocomplete="off"></label>
+<select id="categoria" aria-label="Filtrar por categoria"><option value="">Todas as categorias</option></select>
+</div>
+<div class="count"><span id="total" role="status">5 referências</span><button id="limpar" hidden>Limpar filtros</button></div>
+<section class="list" aria-label="Referências">
+<article id="autoloader" data-categoria="Automação"><div class="icon">A</div><div class="entry"><div class="head"><h2>Autoloader</h2><span class="tag">Automação</span></div><p>Nome genérico de iniciativas de carregamento automático. A ficha não identifica uma implementação específica.</p></div></article>
+<article id="kstuff" data-categoria="Sistema"><div class="icon">K</div><div class="entry"><div class="head"><h2>kstuff</h2><span class="tag">Sistema</span></div><p>Projeto de software de sistema do ecossistema de homebrew do PS5.</p></div></article>
+<article id="nanodns" data-categoria="Rede"><div class="icon">N</div><div class="entry"><div class="head"><h2>nanoDNS</h2><span class="tag">Rede</span></div><p>Projeto ligado ao DNS, o serviço que associa nomes de domínio a endereços de rede.</p></div></article>
+<article id="nexhen" data-categoria="Homebrew"><div class="icon">N</div><div class="entry"><div class="head"><h2>nexHEN</h2><span class="tag">Homebrew</span></div><p>Projeto relacionado ao ambiente de aplicativos independentes para PS5.</p></div></article>
+<article id="shadowmount" data-categoria="Armazenamento"><div class="icon">S</div><div class="entry"><div class="head"><h2>ShadowMount</h2><span class="tag">Armazenamento</span></div><p>Projeto relacionado à organização e montagem de volumes de armazenamento.</p></div></article>
+<p id="vazio" hidden>Nenhuma referência encontrada. Tente outro nome ou categoria.</p>
+</section>
+</main>
+<footer class="wrap"><span>Projeto independente, sem vínculo com a Sony Interactive Entertainment.</span><a data-gh="/issues" hidden>Ver sugestões e votar ↗</a></footer>
+<script>
+const conta = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+if (conta && location.pathname.split("/")[1] === "ps5-essential-payloads") {
+  for (const a of document.querySelectorAll("a[data-gh]")) {
+    a.href = "https://github.com/" + conta[1] + "/ps5-essential-payloads" + a.dataset.gh;
+    a.hidden = false;
+  }
+}
+const buscar = document.querySelector("#busca");
+const categoria = document.querySelector("#categoria");
+const limpar = document.querySelector("#limpar");
+const artigos = Array.from(document.querySelectorAll("article"));
+const normalizar = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+const categorias = new Set(artigos.map(el => el.dataset.categoria));
+for (const nome of Array.from(categorias).sort((a,b) => a.localeCompare(b,"pt-BR"))) {
+  categoria.add(new Option(nome,nome));
+}
+function filtrar() {
+  const texto = normalizar(buscar.value);
+  let total = 0;
+  for (const el of artigos) {
+    const campos = Array.from(el.querySelectorAll("h2,.tag,p"), n=>n.textContent).join(" ");
+    el.hidden = Boolean((categoria.value && el.dataset.categoria !== categoria.value) || !normalizar(campos).includes(texto));
+    if (!el.hidden) total++;
+  }
+  limpar.hidden = !texto && !categoria.value;
+  document.querySelector("#total").textContent = total + (total === 1 ? " referência" : " referências");
+  document.querySelector("#vazio").hidden = total !== 0;
+}
+buscar.oninput = categoria.onchange = filtrar;
+limpar.onclick = () => { buscar.value = categoria.value = ""; filtrar(); buscar.focus(); };
+filtrar();
+</script>
+</body>
+</html>

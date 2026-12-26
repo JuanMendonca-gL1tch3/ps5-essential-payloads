@@ -1,0 +1,39 @@
+name: Sugerir um utilitário
+description: Proponha um projeto de homebrew para o catálogo ou para o README.
+title: "[Sugestão] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Procure pelo nome nas sugestões existentes e vote com 👍 na mensagem inicial.
+        O responsável pelo catálogo avalia a utilidade e a origem de cada sugestão.
+        Envie a página do autor, sem anexos, links de download ou instruções de desbloqueio.
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do projeto
+    validations:
+      required: true
+  - type: input
+    id: origem
+    attributes:
+      label: Página oficial do autor
+      placeholder: https://github.com/autor/projeto
+    validations:
+      required: true
+  - type: dropdown
+    id: secao
+    attributes:
+      label: Onde deveria aparecer?
+      options:
+        - Catálogo de homebrew
+        - Ferramentas complementares do README
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Como este projeto ajuda a comunidade?
+      description: Indique a utilidade, a compatibilidade declarada e, se disponível, o link da licença.
+    validations:
+      required: true

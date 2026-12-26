@@ -1,0 +1,36 @@
+{
+  "name": "PS5 Essential Payloads",
+  "tipo": "referencias",
+  "itens": [
+    {
+      "id": "autoloader",
+      "nome": "Autoloader",
+      "categoria": "Automação",
+      "resumo": "Nome genérico de iniciativas de carregamento automático. A ficha não identifica uma implementação específica."
+    },
+    {
+      "id": "kstuff",
+      "nome": "kstuff",
+      "categoria": "Sistema",
+      "resumo": "Projeto de software de sistema do ecossistema de homebrew do PS5."
+    },
+    {
+      "id": "nanodns",
+      "nome": "nanoDNS",
+      "categoria": "Rede",
+      "resumo": "Projeto ligado ao DNS, o serviço que associa nomes de domínio a endereços de rede."
+    },
+    {
+      "id": "nexhen",
+      "nome": "nexHEN",
+      "categoria": "Homebrew",
+      "resumo": "Projeto relacionado ao ambiente de aplicativos independentes para PS5."
+    },
+    {
+      "id": "shadowmount",
+      "nome": "ShadowMount",
+      "categoria": "Armazenamento",
+      "resumo": "Projeto relacionado à organização e montagem de volumes de armazenamento."
+    }
+  ]
+}

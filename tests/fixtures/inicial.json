@@ -1,0 +1,31 @@
+{
+  "name": "PS5 Essential Payloads",
+  "payloads": [
+    {
+      "id": "relogio",
+      "name": "Relógio",
+      "filename": "relogio.elf",
+      "url": "https://amostra.invalid/2.0/relogio.elf",
+      "version": "2.0",
+      "last_update": "2026-01-10",
+      "description": "Exemplo fictício de relógio para firmware 9.00.",
+      "category": "Demonstração",
+      "author": "Equipe fictícia",
+      "source": "https://amostra.invalid/relogio",
+      "checksum": "5b1707c086d2560e799f883edd94edaee77dc22c22296db0a15147111efc4972"
+    },
+    {
+      "id": "relogio-legacy",
+      "name": "Relógio Legacy",
+      "filename": "relogio-legacy.elf",
+      "url": "https://amostra.invalid/1.9/relogio-legacy.elf",
+      "version": "1.9",
+      "last_update": "2026-01-05",
+      "description": "Exemplo fictício de relógio para firmware 8.00.",
+      "category": "Demonstração",
+      "author": "Equipe fictícia",
+      "source": "https://amostra.invalid/relogio",
+      "checksum": "620638b0a8123af7958f6bb9c1735c8a841a7998748affe2dab5ff8bfb7c5125"
+    }
+  ]
+}
