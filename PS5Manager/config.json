@@ -1,0 +1,9 @@
+{
+  "ip": "192.168.0.17",
+  "firmware": "14.00",
+  "github_token": "",
+  "repos_path": "repos.json",
+  "cache_path": "cache",
+  "payloads_path": "payloads",
+  "first_boot": true
+}

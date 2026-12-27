@@ -1,0 +1,598 @@
+{
+  "components": {
+    "legacy_Edigax_ps5-14xx-host": {
+      "id": "legacy_Edigax_ps5-14xx-host",
+      "upstream": "Edigax/ps5-14xx-host",
+      "category": "01. Exploit Base",
+      "role": "Base Exploit",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from Edigax/ps5-14xx-host",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_elfldr": {
+      "id": "legacy_ps5-payload-dev_elfldr",
+      "upstream": "ps5-payload-dev/elfldr",
+      "category": "01. Exploit Base",
+      "role": "Base Exploit",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/elfldr",
+      "last_updated": null
+    },
+    "legacy_shahrilnet_ps5-payload-manager": {
+      "id": "legacy_shahrilnet_ps5-payload-manager",
+      "upstream": "shahrilnet/ps5-payload-manager",
+      "category": "01. Exploit Base",
+      "role": "Base Exploit",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from shahrilnet/ps5-payload-manager",
+      "last_updated": null
+    },
+    "legacy_drakmor_nanoDNS": {
+      "id": "legacy_drakmor_nanoDNS",
+      "upstream": "drakmor/nanoDNS",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from drakmor/nanoDNS",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_offact": {
+      "id": "legacy_ps5-payload-dev_offact",
+      "upstream": "ps5-payload-dev/offact",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/offact",
+      "last_updated": null
+    },
+    "legacy_phantomptr_ps5upload": {
+      "id": "legacy_phantomptr_ps5upload",
+      "upstream": "phantomptr/ps5upload",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from phantomptr/ps5upload",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_ftpsrv": {
+      "id": "legacy_ps5-payload-dev_ftpsrv",
+      "upstream": "ps5-payload-dev/ftpsrv",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/ftpsrv",
+      "last_updated": null
+    },
+    "legacy_drakmor_shadowMountPlus": {
+      "id": "legacy_drakmor_shadowMountPlus",
+      "upstream": "drakmor/shadowMountPlus",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from drakmor/shadowMountPlus",
+      "last_updated": null
+    },
+    "legacy_ReSo72_nexHEN": {
+      "id": "legacy_ReSo72_nexHEN",
+      "upstream": "ReSo72/nexHEN",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ReSo72/nexHEN",
+      "last_updated": null
+    },
+    "legacy_ItsJokerZz_nexHEN": {
+      "id": "legacy_ItsJokerZz_nexHEN",
+      "upstream": "ItsJokerZz/nexHEN",
+      "category": "02. Autoload PS5",
+      "role": "Autoloader",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9021,
+        9120,
+        19113
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ItsJokerZz/nexHEN",
+      "last_updated": null
+    },
+    "legacy_Pharaoh2k_ps5debug-NG": {
+      "id": "legacy_Pharaoh2k_ps5debug-NG",
+      "upstream": "Pharaoh2k/ps5debug-NG",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        2812
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from Pharaoh2k/ps5debug-NG",
+      "last_updated": null
+    },
+    "legacy_n0llptr_Save-Garage-JB-PS5": {
+      "id": "legacy_n0llptr_Save-Garage-JB-PS5",
+      "upstream": "n0llptr/Save-Garage-JB-PS5",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        9024
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from n0llptr/Save-Garage-JB-PS5",
+      "last_updated": null
+    },
+    "legacy_astrelsky_ps5-fan-control": {
+      "id": "legacy_astrelsky_ps5-fan-control",
+      "upstream": "astrelsky/ps5-fan-control",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from astrelsky/ps5-fan-control",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_zftpd": {
+      "id": "legacy_ps5-payload-dev_zftpd",
+      "upstream": "ps5-payload-dev/zftpd",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [
+        2121
+      ],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/zftpd",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_klog": {
+      "id": "legacy_ps5-payload-dev_klog",
+      "upstream": "ps5-payload-dev/klog",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/klog",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_shsrv": {
+      "id": "legacy_ps5-payload-dev_shsrv",
+      "upstream": "ps5-payload-dev/shsrv",
+      "category": "03. Payload Sob Demanda",
+      "role": "On-Demand",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/shsrv",
+      "last_updated": null
+    },
+    "legacy_DrYenyen_BlackBox-PS5": {
+      "id": "legacy_DrYenyen_BlackBox-PS5",
+      "upstream": "DrYenyen/BlackBox-PS5",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from DrYenyen/BlackBox-PS5",
+      "last_updated": null
+    },
+    "legacy_EchoStretch_ps5-app-dumper": {
+      "id": "legacy_EchoStretch_ps5-app-dumper",
+      "upstream": "EchoStretch/ps5-app-dumper",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from EchoStretch/ps5-app-dumper",
+      "last_updated": null
+    },
+    "legacy_astrelsky_ps5-download-manager": {
+      "id": "legacy_astrelsky_ps5-download-manager",
+      "upstream": "astrelsky/ps5-download-manager",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from astrelsky/ps5-download-manager",
+      "last_updated": null
+    },
+    "legacy_Yahballon_JB_STORE": {
+      "id": "legacy_Yahballon_JB_STORE",
+      "upstream": "Yahballon/JB_STORE",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from Yahballon/JB_STORE",
+      "last_updated": null
+    },
+    "legacy_mihawk-99_PS5_Mariachii": {
+      "id": "legacy_mihawk-99_PS5_Mariachii",
+      "upstream": "mihawk-99/PS5_Mariachii",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from mihawk-99/PS5_Mariachii",
+      "last_updated": null
+    },
+    "legacy_ps5-payload-dev_RetroArch": {
+      "id": "legacy_ps5-payload-dev_RetroArch",
+      "upstream": "ps5-payload-dev/RetroArch",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5-payload-dev/RetroArch",
+      "last_updated": null
+    },
+    "legacy_sainsaji_EVO-PLAYER-PS5": {
+      "id": "legacy_sainsaji_EVO-PLAYER-PS5",
+      "upstream": "sainsaji/EVO-PLAYER-PS5",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from sainsaji/EVO-PLAYER-PS5",
+      "last_updated": null
+    },
+    "legacy_02dnot_Jelly5": {
+      "id": "legacy_02dnot_Jelly5",
+      "upstream": "02dnot/Jelly5",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from 02dnot/Jelly5",
+      "last_updated": null
+    },
+    "legacy_ramalhoboss_BrowserPS5": {
+      "id": "legacy_ramalhoboss_BrowserPS5",
+      "upstream": "ramalhoboss/BrowserPS5",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ramalhoboss/BrowserPS5",
+      "last_updated": null
+    },
+    "legacy_kvaps_ProsperoWeb": {
+      "id": "legacy_kvaps_ProsperoWeb",
+      "upstream": "kvaps/ProsperoWeb",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from kvaps/ProsperoWeb",
+      "last_updated": null
+    },
+    "legacy_ps5xploit_WBrowser": {
+      "id": "legacy_ps5xploit_WBrowser",
+      "upstream": "ps5xploit/WBrowser",
+      "category": "04. App (/data/homebrew)",
+      "role": "Homebrew App",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from ps5xploit/WBrowser",
+      "last_updated": null
+    },
+    "legacy_quer3q_ps5-dump-forge": {
+      "id": "legacy_quer3q_ps5-dump-forge",
+      "upstream": "quer3q/ps5-dump-forge",
+      "category": "05. Ferramenta de PC",
+      "role": "PC Tool",
+      "fw_support": [
+        "14.00",
+        "14.42"
+      ],
+      "ports": [],
+      "preferred_assets": [
+        ".elf",
+        ".bin",
+        ".zip"
+      ],
+      "enabled_in_autoload": true,
+      "forks": [],
+      "description": "Migrated from quer3q/ps5-dump-forge",
+      "last_updated": null
+    }
+  }
+}
